@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Hadil 👋
 
-<!--
-**hadilslim003-byte/hadilslim003-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 IT Engineering Student
 
-Here are some ideas to get you started:
+💻 Interested in:
+- Web Development
+- Cybersecurity
+- Artificial Intelligence
+- Cloud Computing
+- Networking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Current projects:
+- Orenda - Immersive learning platform
+- HackTheShop - E-commerce & cybersecurity project
+- ISAC - Integrated Sensing and Communication project
+
+🛠 Technologies:
+- Python
+- Java
+- C/C++
+- HTML/CSS
+- JavaScript
+- SQL
+- MATLAB
+
+📚 Currently learning:
+- AWS Cloud
+- Linux
+- Software Development
+
+📫 Contact:
+- LinkedIn: Hadil Slim
+- Email: hadil.slim003@gmail.com
